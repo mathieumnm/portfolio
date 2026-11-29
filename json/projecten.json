@@ -1,0 +1,46 @@
+{
+  "projecten": [
+    {
+      "titel": "Webwiz — Netwerkbekabeling",
+      "samenvatting": "Een schoolproject rond netwerkbekabeling en het selecteren van netwerkcomponenten.",
+      "afbeelding": "images/server.jpg",
+      "alt": "Serveropstelling voor een netwerkproject",
+      "link": "project-webwiz.html"
+    },
+    {
+      "titel": "Mijn portfolio website",
+      "samenvatting": "Een persoonlijke portfolio waarin ik mijn projecten en vaardigheden voorstel.",
+      "afbeelding": "images/setup.jpg",
+      "alt": "Computeropstelling bij het maken van de portfolio website",
+      "link": "project-portfolio.html"
+    },
+    {
+      "titel": "AI Trading Tool",
+      "samenvatting": "Een project in ontwikkeling dat nieuws en marktgegevens analyseert om inzichten voor aandelen en ETF's te verzamelen.",
+      "afbeelding": "images/sfeer.jpg",
+      "alt": "Werkplek voor het ontwikkelen van een Python-project",
+      "link": "project-ai-trading-tool.html"
+    },
+    {
+      "titel": "Project in ontwikkeling",
+      "samenvatting": "De nieuwste projecten komen weldra online.",
+      "afbeelding": "images/setup.jpg",
+      "alt": "Computeropstelling",
+      "link": "project-in-ontwikkeling-1.html"
+    },
+    {
+      "titel": "Project in ontwikkeling",
+      "samenvatting": "De nieuwste projecten komen weldra online.",
+      "afbeelding": "images/setup.jpg",
+      "alt": "Computeropstelling",
+      "link": "project-in-ontwikkeling-2.html"
+    },
+    {
+      "titel": "Project in ontwikkeling",
+      "samenvatting": "De nieuwste projecten komen weldra online.",
+      "afbeelding": "images/setup.jpg",
+      "alt": "Computeropstelling",
+      "link": "project-in-ontwikkeling-3.html"
+    }
+  ]
+}
