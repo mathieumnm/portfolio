@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url><loc>http://127.0.0.1:5500/portfolio/index.html</loc></url>
+    <url><loc>http://127.0.0.1:5500/portfolio/portfolio.html</loc></url>
+    <url><loc>http://127.0.0.1:5500/portfolio/contact.html</loc></url>
+    <url><loc>http://127.0.0.1:5500/portfolio/project-webwiz.html</loc></url>
+    <url><loc>http://127.0.0.1:5500/portfolio/project-portfolio.html</loc></url>
+    <url><loc>http://127.0.0.1:5500/portfolio/project-AI-trading-tool.html</loc></url>
+    <url><loc>http://127.0.0.1:5500/portfolio/project-in-ontwikkeling-1.html</loc></url>
+    <url><loc>http://127.0.0.1:5500/portfolio/project-in-ontwikkeling-2.html</loc></url>
+    <url><loc>http://127.0.0.1:5500/portfolio/project-in-ontwikkeling-3.html</loc></url>
+</urlset>

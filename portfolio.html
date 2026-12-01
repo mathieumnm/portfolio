@@ -7,6 +7,9 @@
     <title>portfolio - Mathieu Menten</title>
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/portfolio.js" defer></script>
+    <script src="js/menu.js" defer></script>
+    <script src="js/klanten.js" defer></script>
 </head>
 <body class="bg-[#1A1A1A] text-[#D9D9D9]">
 
@@ -23,15 +26,39 @@
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop" class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
 
-            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
-                <ul class="flex flex-col md:flex-row md:gap-2">
-                    <li><a href="index.html" class="block px-3 py-2 rounded-lg text-white hover:bg-[#006039] hover:text-white">Home</a></li>
-                    <li><a href="portfolio.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-[#006039] text-white font-semibold">Portfolio</a></li>
-                    <li><a href="project.html" class="block px-3 py-2 rounded-lg text-white hover:bg-[#006039] hover:text-white">Projecten</a></li>
-                    <li><a href="contact.html" class="block px-3 py-2 rounded-lg text-white hover:bg-[#006039] hover:text-white">Contact</a></li>
-                </ul>
+                <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+                    <ul class="flex flex-col md:flex-row md:gap-2">
+                        <li>
+                            <a href="index.html"
+                            class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">
+                                Home
+                            </a>
+                        </li>
 
-            </nav>
+                        <li class="relative group">
+                            <a href="portfolio.html" aria-current="page"
+                            class="block rounded-lg px-3 py-2 bg-[#006039] text-white font-semibold hover:bg-[#006039]">
+                                Portfolio
+                            </a>
+
+                            <ul class="hidden md:absolute md:left-0 md:top-full md:z-10 md:min-w-56 md:rounded-lg md:border md:border-[#003D27] md:bg-[#1A1A1A] md:p-2 group-hover:block group-focus-within:block">
+                                <li><a href="project-webwiz.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">Webwiz - Netwerkbekabeling</a></li>
+                                <li><a href="project-portfolio.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">Mijn portfolio website</a></li>
+                                <li><a href="project-AI-trading-tool.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">AI Trading Tool</a></li>
+                                <li><a href="project-in-ontwikkeling-1.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">Project in ontwikkeling 1</a></li>
+                                <li><a href="project-in-ontwikkeling-2.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">Project in ontwikkeling 2</a></li>
+                                <li><a href="project-in-ontwikkeling-3.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">Project in ontwikkeling 3</a></li>
+                            </ul>
+                        </li>
+
+                        <li>
+                            <a href="contact.html"
+                            class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
         </header>
 
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
@@ -39,69 +66,44 @@
                 <h1 class="text-3xl md:text-4xl font-bold mb-2">mijn projecten</h1>
                 <p class="text-[#D9D9D9] mb-6">Een overzicht van mijn projecten voor school en thuis.</p>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 
-                    <article class="bg-[#1A1A1A] border border-[#003D27] rounded-lg p-4">
-                        <img src="images/server.jpg" alt="server opstelling" width="800" height="450" class="aspect-video w-full object-cover">
+                    <p id="melding" class="mb-4" aria-live="polite">Even geduld...</p>
 
-                        <div class="p-4">
-                            <h2 class="text-xl font-bold mb-2">thuis netwerken met vlan</h2>
-                            <p class="text-[#D9D9D9] mb-3">Een netwerk met gescheiden segmenten voor werk en gasten.</p>
-                            <a href="project.html" class="text-green-800 underline hover:text-green-900">bekijk project</a>
-                        </div>
-                    </article>
+                    <div id="projectenlijst" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <template id="project-template">
+                            <article class="bg-[#1A1A1A] border border-[#003D27] rounded-lg p-4">
+                                <img data-veld="afbeelding" alt="" width="800" height="450"
+                                    class="aspect-video w-full object-cover">
 
-                    <article class="bg-[#1A1A1A] border border-[#003D27] rounded-lg p-4">
-                        <img src="images/setup.jpg" alt="foto van een setup" width="800" height="450" class="aspect-video w-full object-cover">
+                                <div class="p-4">
+                                    <h2 data-veld="titel" class="text-xl font-bold mb-2"></h2>
+                                    <p data-veld="samenvatting" class="text-[#D9D9D9] mb-3"></p>
+                                    <a data-veld="link" class="text-green-800 underline hover:text-green-900">
+                                        Bekijk project
+                                    </a>
+                                </div>
+                            </article>
+                        </template>
+                    </div>
 
-                        <div class="p-4">
-                            <h2 class="text-xl font-bold mb-2">thuis netwerken met vlan</h2>
-                            <p class="text-[#D9D9D9] mb-3">Een netwerk met gescheiden segmenten voor werk en gasten.</p>
-                            <a href="project.html" class="text-green-800 underline hover:text-green-900">bekijk project</a>
-                        </div>
-                    </article>
+                <section aria-labelledby="klanten-titel">
+                    <h2 id="klanten-titel">Demo-klanten</h2>
+                    <p>Dit zijn fictieve gegevens die via een API worden opgehaald.</p>
 
-                    <article class="bg-[#1A1A1A] border border-[#003D27] rounded-lg p-4">
-                        <img src="images/setup.jpg" alt="foto van een setup" width="800" height="450" class="aspect-video w-full object-cover">
+                    <p id="klanten-status" role="status">Klanten laden...</p>
 
-                        <div class="p-4">
-                            <h2 class="text-xl font-bold mb-2">thuis netwerken met vlan</h2>
-                            <p class="text-[#D9D9D9] mb-3">Een netwerk met gescheiden segmenten voor werk en gasten.</p>
-                            <a href="project.html" class="text-green-800 underline hover:text-green-900">bekijk project</a>
-                        </div>
-                    </article>
+                    <div id="klanten-lijst">
+                        <template id="klant-template">
+                            <article>
+                                <h3 class="klant-naam"></h3>
+                                <p class="klant-bedrijf"></p>
+                                <p class="klant-email"></p>
+                            </article>
+                        </template>
+                    </div>
+                </section>
 
-                    <article class="bg-[#1A1A1A] border border-[#003D27] rounded-lg p-4">
-                        <img src="images/setup.jpg" alt="foto van een setup" width="800" height="450" class="aspect-video w-full object-cover">
 
-                        <div class="p-4">
-                            <h2 class="text-xl font-bold mb-2">thuis netwerken met vlan</h2>
-                            <p class="text-[#D9D9D9] mb-3">Een netwerk met gescheiden segmenten voor werk en gasten.</p>
-                            <a href="project.html" class="text-green-800 underline hover:text-green-900">bekijk project</a>
-                        </div>
-                    </article>
-
-                    <article class="bg-[#1A1A1A] border border-[#003D27] rounded-lg p-4">
-                        <img src="images/setup.jpg" alt="foto van een setup" width="800" height="450" class="aspect-video w-full object-cover">
-
-                        <div class="p-4">
-                            <h2 class="text-xl font-bold mb-2">thuis netwerken met vlan</h2>
-                            <p class="text-[#D9D9D9] mb-3">Een netwerk met gescheiden segmenten voor werk en gasten.</p>
-                            <a href="project.html" class="text-green-800 underline hover:text-green-900">bekijk project</a>
-                        </div>
-                    </article>
-
-                    <article class="bg-[#1A1A1A] border border-[#003D27] rounded-lg p-4">
-                        <img src="images/setup.jpg" alt="foto van een setup" width="800" height="450" class="aspect-video w-full object-cover">
-
-                        <div class="p-4">
-                            <h2 class="text-xl font-bold mb-2">thuis netwerken met vlan</h2>
-                            <p class="text-[#D9D9D9] mb-3">Een netwerk met gescheiden segmenten voor werk en gasten.</p>
-                            <a href="project.html" class="text-green-800 underline hover:text-green-900">bekijk project</a>
-                        </div>
-                    </article>
-
-                </div>
             </main>
 
             <aside class="bg-[#1A1A1A] border border-[#003D27] rounded-lg p-4">
