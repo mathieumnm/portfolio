@@ -6,21 +6,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact - portfolio Mathieu Menten</title>
 
-    <link
-    rel="stylesheet"
-    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-    crossorigin="">
+    <link rel="canonical" href="https://mathieu-menten.netlify.app/contact.html">
 
-    <script
-        src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-        defer>
-    </script>
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:site_name" content="Mathieu Menten">
+    <meta property="og:title" content="Contact - Mathieu Menten">
+    <meta property="og:description" content="Neem contact op met Mathieu Menten. Bekijk mijn portfolio en ontdek mijn projecten rond systeem- en netwerkbeheer.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:url" content="https://mathieu-menten.netlify.app/contact.html">
+    <meta property="og:image" content="https://mathieu-menten.netlify.app/images/og-cover.png">
+    <meta property="og:image:alt" content="Portfolio van Mathieu Menten met het groene en witte M-logo.">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
     <script src="js/contact-kaart.js" defer></script>
 
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/menu.js" defer></script>
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 
 <body class="bg-[#1A1A1A] text-[#D9D9D9]">
@@ -49,7 +57,7 @@
 
                         <li class="relative group">
                             <a href="portfolio.html" aria-current="page"
-                            class="block rounded-lg px-3 py-2 text-white font-semibold hover:bg-[#006039]">
+                            class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">
                                 Portfolio
                             </a>
 
@@ -100,18 +108,6 @@
                         <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block">Dit e-mailadres klopt niet. Vul het in zoals naam@voorbeeld.com</p>
                     </div>
 
-                    <div>
-                        <label for="gsm" class="block font-medium">
-                            Gsm-nummer
-                        </label>
-
-                        <input type="tel" id="gsm" name="gsm" autocomplete="tel" pattern="04[0-9]{8}" title="Schrijf tien cijfers, beginnend met 04, zonder spaties." aria-describedby="gsm-hulp"
-                            class="peer mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-700 text-gray-900">
-
-                        <p id="gsm-hulp" class="mt-1 text-sm text-[#D9D9D9]">Niet verplicht. Tien cijfers zonder spaties, bijvoorbeeld 0412345678.</p>
-
-                        <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block">Dit nummer klopt niet. Schrijf het zonder spaties: 0412345678.</p>
-                    </div>
 
                     <div>
                         <label for="onderwerp" class="block font-medium">
@@ -126,41 +122,16 @@
                         </select>
                     </div>
 
-                    <fieldset class="md:col-span-2 rounded-lg border border-gray-300 p-4">
-
-                        <legend class="px-2 font-semibold">
-                            Hoe wil je antwoord krijgen?
-                        </legend>
-
-                        <div class="mt-2 flex items-center gap-2">
-                            <input type="radio" id="via-mail" name="antwoord" value="mail" checked class="size-5 accent-green-700">
-                            <label for="via-mail">Per e-mail</label>
-                        </div>
-
-                        <div class="mt-2 flex items-center gap-2">
-                            <input type="radio" id="via-telefoon" name="antwoord" value="telefoon" class="size-5 accent-green-700">
-                            <label for="via-telefoon">Per telefoon</label>
-                        </div>
-
-                    </fieldset>
+                   
 
                     <div class="md:col-span-2">
                         <label for="bericht" class="block font-medium">Je bericht <span class="text-red-700" aria-hidden="true">*</span> </label>
 
                         <textarea id="bericht" name="bericht" rows="5" required minlength="10" aria-describedby="bericht-hulp"  class="peer mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-700 text-gray-900"></textarea>
 
-                        <p id="bericht-hulp" class="mt-1 text-sm text-[#D9D9D9]">Schrijf minstens tien tekens.</p>
-
-                        <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block">Dit bericht is te kort. schrijf minstens tien tekens.</p>
                     </div>
 
-                    <div class="md:col-span-2 flex items-center gap-2">
-                        <input type="checkbox" id="privacy" name="privacy" value="ja" required class="size-5 accent-green-700">
-
-                        <label for="privacy">
-                            Ik geef toestemming om mijn gegevens te gebruiken om mijn vraag te beantwoorden.
-                        </label>
-                    </div>
+                    
 
                     <div class="md:col-span-2">
                         <button type="submit" class="rounded-lg bg-green-800 px-5 py-2 font-semibold text-white hover:bg-green-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-700">Verstuur</button>
@@ -182,14 +153,30 @@
 
                 </div>
 
-                <h2 class="text-xl font-bold mb-3">sociale media</h2>
+                
+                <h2 class="text-xl font-bold mb-3">Waar kan je mij vinden?</h2>
 
-                <ul class="flex flex-wrap gap-3">
+                <ul class="flex flex-wrap gap-4">
                     <li>
-                        <a href="https://github.com/"
-                           class="text-green-800 underline hover:text-green-900">GitHub</a>
+                        <a href="https://github.com/mathieumnm"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-green-800 underline hover:text-green-900">
+                            GitHub
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.linkedin.com/in/mathieu-menten-1857aa334/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-green-800 underline hover:text-green-900">
+                            LinkedIn
+                        </a>
                     </li>
                 </ul>
+
+
                 <br>
                 <br>
                 

@@ -1,9 +1,20 @@
-const kaart = L.map("kaart").setView([50.78053, 5.46327], 16);
+const kaart = L.map("kaart").setView([50.78053, 5.46327], 10);
 
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
 }).addTo(kaart);
 
-const speld = L.marker([50.78053, 5.46327]).addTo(kaart);
+const eigenIcoon = L.icon({
+    iconUrl: "images/logo-marker.svg",
+    iconSize: [64, 64],
+    iconAnchor: [32, 32],
+    popupAnchor: [0, -32]
+});
+
+const speld = L.marker([50.78053, 5.46327], {
+    icon: eigenIcoon,
+    alt: "Locatiemarkering van de Grote Markt in Tongeren",
+    title: "Grote Markt Tongeren"
+}).addTo(kaart);
 
 speld.bindPopup("<b>Grote Markt</b><br>Centrum van Tongeren").openPopup();

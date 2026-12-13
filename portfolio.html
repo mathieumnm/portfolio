@@ -4,12 +4,31 @@
     <meta charset="UTF-8">
     <meta name="description" content="Overzicht van de projecten van Mathieu Menten. Ontdek de projecten.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>portfolio - Mathieu Menten</title>
+
+    <link rel="canonical" href="https://mathieu-menten.netlify.app/portfolio.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:site_name" content="Mathieu Menten">
+    <meta property="og:title" content="Mijn projecten - Mathieu Menten">
+    <meta property="og:description" content="Bekijk de projecten van Mathieu Menten rond systeem- en netwerkbeheer, webtechnologie en technische toepassingen.">
+    <meta property="og:url" content="https://mathieu-menten.netlify.app/portfolio.html">
+    <meta property="og:image" content="https://mathieu-menten.netlify.app/images/og-cover.png">
+    <meta property="og:image:alt" content="Portfolio van Mathieu Menten met het groene en witte M-logo.">
+    <meta name="twitter:card" content="summary_large_image">
+
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+
     <script src="js/portfolio.js" defer></script>
     <script src="js/menu.js" defer></script>
     <script src="js/klanten.js" defer></script>
+
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body class="bg-[#1A1A1A] text-[#D9D9D9]">
 
@@ -19,7 +38,7 @@
 
          <header class="bg-[#1A1A1A] text-[#D9D9D9] border border-[#003D27] rounded-lg p-4 mb-4 flex flex-wrap items-center justify-between gap-4">
             <a href="index.html" class="flex items-center gap-3 text-2xl font-bold tracking-tight">
-                <img src="images/nieuw_logo.png" alt="logo" width="50" height="50" class="size-12 object-contain">
+                <img src="images/nieuw_logo.webp" alt="Persoonlijk M-logo" width="50" height="50" class="size-12 object-contain">
                 <span>Mijn Portfolio</span>
             </a>
 
@@ -63,13 +82,13 @@
 
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
            <main class="lg:col-span-2 bg-[#1A1A1A] border border-[#003D27] rounded-lg p-4" id="inhoud">
-                <h1 class="text-3xl md:text-4xl font-bold mb-2">mijn projecten</h1>
+                <h1 class="text-3xl md:text-4xl font-bold mb-2">Mijn projecten</h1>
                 <p class="text-[#D9D9D9] mb-6">Een overzicht van mijn projecten voor school en thuis.</p>
 
 
                     <p id="melding" class="mb-4" aria-live="polite">Even geduld...</p>
 
-                    <div id="projectenlijst" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div id="projectenlijst" class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <template id="project-template">
                             <article class="bg-[#1A1A1A] border border-[#003D27] rounded-lg p-4">
                                 <img data-veld="afbeelding" alt="" width="800" height="450"
@@ -86,28 +105,24 @@
                         </template>
                     </div>
 
-                <section aria-labelledby="klanten-titel">
-                    <h2 id="klanten-titel">Demo-klanten</h2>
-                    <p>Dit zijn fictieve gegevens die via een API worden opgehaald.</p>
 
-                    <p id="klanten-status" role="status">Klanten laden...</p>
-
-                    <div id="klanten-lijst">
-                        <template id="klant-template">
-                            <article>
-                                <h3 class="klant-naam"></h3>
-                                <p class="klant-bedrijf"></p>
-                                <p class="klant-email"></p>
-                            </article>
-                        </template>
+                <noscript>
+                    <div class="mt-6">
+                        <p>Mijn projecten:</p>
+                        <ul class="mt-2 list-disc pl-6">
+                            <li><a href="project-webwiz.html">WebWiz</a></li>
+                            <li><a href="project-portfolio.html">Portfolio website</a></li>
+                            <li><a href="project-AI-trading-tool.html">AI Trading Tool</a></li>
+                            <li><a href="project-in-ontwikkeling-1.html">Project in ontwikkeling 1</a></li>
+                            <li><a href="project-in-ontwikkeling-2.html">Project in ontwikkeling 2</a></li>
+                            <li><a href="project-in-ontwikkeling-3.html">Project in ontwikkeling 3</a></li>
+                        </ul>
                     </div>
-                </section>
-
-
+                </noscript>
             </main>
 
             <aside class="bg-[#1A1A1A] border border-[#003D27] rounded-lg p-4">
-                <h2 class="text-2xl font-bold mb-4">vaardigheden</h2>
+                <h2 class="text-2xl font-bold mb-4">Vaardigheden</h2>
                  <ul class="flex flex-wrap gap-2 mb-6">
                     <li class="bg-green-300 text-[#1A1A1A] rounded-full px-3 py-1">HTML</li>
                     <li class="bg-green-300 text-[#1A1A1A] rounded-full px-3 py-1">Tailwind CSS</li>
@@ -115,8 +130,7 @@
                     <li class="bg-green-300 text-[#1A1A1A] rounded-full px-3 py-1">Netwerken</li>
                     <li class="bg-green-300 text-[#1A1A1A] rounded-full px-3 py-1">Windows</li>
                 </ul>
-                <h2 class="text-xl font-bold mb-2">meer weten</h2>
-                <p class="mb-3">Wil je meer informatie over mijn projecten?</p>
+                <h2 class="text-xl font-bold mb-2">Wil je meer info over mijn projecten?</h2>
                 <a href="contact.html" class="text-green-800 underline hover:text-green-900">contacteer mij</a>
 
             </aside>
