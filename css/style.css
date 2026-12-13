@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 body {
     font-family: "Poppins", sans-serif;
 }
@@ -40,3 +41,47 @@ body {
     outline: 2px solid #86efac;
     outline-offset: 4px;
 }
+=======
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+
+/* Horizontale slideshow WebWiz */
+.project-slideshow {
+    display: flex;
+    flex-wrap: nowrap;
+    width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    gap: 16px;
+    padding-bottom: 12px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+}
+
+.project-slide {
+    flex: 0 0 100%;
+    min-width: 0;
+    scroll-snap-align: center;
+}
+
+.project-slide img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.project-slide figcaption {
+    margin-top: 8px;
+    font-size: 0.875rem;
+    color: #888;
+}
+
+.project-slideshow:focus-visible {
+    outline: 2px solid #86efac;
+    outline-offset: 4px;
+}
+>>>>>>> fdecbd1ef8d447db864e2ed5a91050891cf2a368

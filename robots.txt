@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 User-agent: GPTBot
 Disallow: /
 
@@ -19,4 +20,27 @@ Allow: /
 User-agent: *
 Allow: /
 
+=======
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+>>>>>>> fdecbd1ef8d447db864e2ed5a91050891cf2a368
 Sitemap: https://mathieu-menten.netlify.app/sitemap.xml
