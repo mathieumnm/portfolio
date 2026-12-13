@@ -2,9 +2,21 @@
 <html lang="nl-be">
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content="Home van de portfolio van Mathieu Menten. Ontdek mijn portfolio.">
+    <meta name="description" content="Ontdek het portfolio van Mathieu Menten, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk projecten rond netwerken, servers, Linux en webtechnologie.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home - portfolio Mathieu Menten</title>
+
+    <link rel="canonical" href="https://mathieu-menten.netlify.app/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:site_name" content="Mathieu Menten">
+    <meta property="og:title" content="Mathieu Menten - Portfolio">
+    <meta property="og:url" content="https://mathieu-menten.netlify.app/">
+    <meta property="og:image" content="https://mathieu-menten.netlify.app/images/og-cover.png">
+    <meta property="og:image:alt" content="Portfolio van Mathieu Menten met het groene en witte M-logo.">
+    <meta property="og:description" content="Ontdek het portfolio van Mathieu Menten, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk projecten rond netwerken, servers, Linux en webtechnologie.">
+    <meta name="twitter:card" content="summary_large_image">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,6 +25,35 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/tailwind.css">
     <script src="js/menu.js" defer></script>
+
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mathieu Menten",
+        "url": "https://mathieu-menten.netlify.app/",
+        "jobTitle": "Student systeem- en netwerkbeheer",
+        "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "AP Hogeschool"
+        },
+        "knowsAbout": [
+            "Systeembeheer",
+            "Netwerkbeheer",
+            "Webtechnologie",
+            "Python"
+        ],
+        "sameAs": [
+            "https://github.com/mathieumnm"
+        ]
+    }
+    </script>
 </head>
 
 <body class="bg-[#1A1A1A] text-[#D9D9D9]">
@@ -21,60 +62,75 @@
 
     <div class="max-w-6xl mx-auto px-4 py-4">
     
+        
         <header class="bg-[#1A1A1A] text-[#D9D9D9] border border-[#003D27] rounded-lg p-4 mb-4 flex flex-wrap items-center justify-between gap-4">
+
             <a href="index.html" class="flex items-center gap-3 text-2xl font-bold tracking-tight">
-                <img src="images/nieuw_logo.png" alt="logo" width="50" height="50" class="size-12 object-contain">
+                <img src="images/nieuw_logo.webp" alt="Persoonlijk M-logo" width="50" height="50" class="size-12 object-contain">
                 <span>Mijn Portfolio</span>
             </a>
 
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop" class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
 
-                <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
-                    <ul class="flex flex-col md:flex-row md:gap-2">
-                        <li>
-                            <a href="index.html" aria-current="page" class="block rounded-lg px-3 py-2 bg-[#006039] text-white font-semibold hover:bg-[#006039]">Home</a>
-                        </li>
+            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+                <ul class="flex flex-col md:flex-row md:gap-2">
+                    <li>
+                        <a href="index.html" aria-current="page"
+                        class="block rounded-lg px-3 py-2 bg-[#006039] text-white font-semibold hover:bg-[#006039]">
+                            Home
+                        </a>
+                    </li>
 
-                        <li class="relative group">
-                            <a href="portfolio.html" aria-current="page"
-                            class="block rounded-lg px-3 py-2 text-white font-semibold hover:bg-[#006039]">
-                                Portfolio
-                            </a>
+                    <li class="relative group">
+                        <a href="portfolio.html"
+                        class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">
+                            Portfolio
+                        </a>
 
-                            <ul class="hidden md:absolute md:left-0 md:top-full md:z-10 md:min-w-56 md:rounded-lg md:border md:border-[#003D27] md:bg-[#1A1A1A] md:p-2 group-hover:block group-focus-within:block">
-                                <li><a href="project-webwiz.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">Webwiz - Netwerkbekabeling</a></li>
-                                <li><a href="project-portfolio.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">Mijn portfolio website</a></li>
-                                <li><a href="project-AI-trading-tool.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">AI Trading Tool</a></li>
-                                <li><a href="project-in-ontwikkeling-1.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">Project in ontwikkeling 1</a></li>
-                                <li><a href="project-in-ontwikkeling-2.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">Project in ontwikkeling 2</a></li>
-                                <li><a href="project-in-ontwikkeling-3.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">Project in ontwikkeling 3</a></li>
-                            </ul>
-                        </li>
+                        <ul class="hidden md:absolute md:left-0 md:top-full md:z-10 md:w-72 md:rounded-lg md:border md:border-[#003D27] md:bg-[#1A1A1A] md:p-2 group-hover:block group-focus-within:block">
+                            <li><a href="project-webwiz.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">Webwiz - Netwerkbekabeling</a></li>
+                            <li><a href="project-portfolio.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">Mijn portfolio website</a></li>
+                            <li><a href="project-AI-trading-tool.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">AI Trading Tool</a></li>
+                            <li><a href="project-in-ontwikkeling-1.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">Project in ontwikkeling 1</a></li>
+                            <li><a href="project-in-ontwikkeling-2.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">Project in ontwikkeling 2</a></li>
+                            <li><a href="project-in-ontwikkeling-3.html" class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">Project in ontwikkeling 3</a></li>
+                        </ul>
+                    </li>
 
-                        <li>
-                            <a href="contact.html"
-                            class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">
-                                Contact
-                            </a>
-                        </li>
-                    </ul>
-                </nav>
+                    <li>
+                        <a href="contact.html"
+                        class="block rounded-lg px-3 py-2 text-white hover:bg-[#006039]">
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
         </header>
 
-        
+
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
-
+        
             <main class="lg:col-span-2 bg-[#1A1A1A] border border-[#003D27] rounded-lg p-4" id="inhoud">
-                <section class="rounded-lg bg-[url(../images/sfeer.jpg)] bg-cover bg-center bg-gray-600 bg-blend-multiply px-6 py-16 text-center">
-                    <p class="text-sm font-semibold uppercase tracking-widest text-green-300 mb-3">Systeem- en netwerkbeheerder</p>
 
-                    <h1 class="text-3xl md:text-4xl font-bold tracking-tight text-white mb-4">Welkom, ik ben Mathieu</h1>
+                <section class="rounded-lg bg-[url(../images/sfeer.jpg)] bg-cover bg-center bg-gray-600 bg-blend-multiply px-6 py-16 text-center">
+
+                    <p class="text-sm font-semibold uppercase tracking-widest text-green-300 mb-3">
+                        Systeem- en netwerkbeheer
+                    </p>
+
+                    <h1 class="text-3xl md:text-4xl font-bold tracking-tight text-white mb-4">
+                        Systeem- en netwerkbeheer in de praktijk
+                    </h1>
 
                     <p class="leading-relaxed text-gray-100 mb-6">
-                        Ik studeer systeem- en netwerkbeheer aan AP Hogeschool in Antwerpen, en zit momenteel in mijn eerste jaar. Ik interesseer me voor computers, netwerken en het bouwen van technische projecten.</p>
+                        Ontdek mijn portfolio met projecten rond IT-infrastructuur,
+                        netwerkbeheer, systeembeheer en webtechnologie.
+                    </p>
 
-                    <a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-green-300 px-5 py-2 font-semibold text-gray-900 hover:bg-[#006039]">Bekijk mijn projecten
+                    <a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-green-300 px-5 py-2 font-semibold text-gray-900 hover:bg-[#006039]">
+                        Bekijk mijn projecten
 
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
@@ -91,12 +147,73 @@
                         </svg>
                     </a>
                 </section>
+
+                <section class="mt-6 rounded-lg p-5">
+                    <br>
+                    <h2 class="text-2xl font-bold mb-4">
+                        Mijn opleiding en technische interesses
+                    </h2>
+
+                    <p class="leading-relaxed mb-4">
+                        Mijn naam is Mathieu Menten en ik studeer Systeem- en Netwerkbeheer
+                        aan AP Hogeschool in Antwerpen. Tijdens deze opleiding verdiep ik
+                        mij in de werking, configuratie en het beheer van computersystemen
+                        en computernetwerken. Mijn interesse ligt vooral bij de technische
+                        kant van IT: begrijpen hoe systemen met elkaar communiceren,
+                        problemen oplossen en ervoor zorgen dat een IT-omgeving betrouwbaar
+                        en veilig blijft werken.
+                    </p>
+
+                    <p class="leading-relaxed mb-4">
+                        Binnen mijn opleiding maak ik kennis met verschillende onderdelen
+                        van de IT-sector. Zo werk ik met Windows- en Linux-besturingssystemen,
+                        netwerkconfiguraties, servers en verschillende beheertools. Daarbij
+                        leer ik onder andere hoe IP-adressering, DNS, DHCP en
+                        netwerkcommunicatie functioneren. Door theorie te combineren met
+                        praktische labo-opdrachten kan ik deze kennis stap voor stap
+                        toepassen.
+                    </p>
+
+                    <p class="leading-relaxed mb-4">
+                        Naast systeem- en netwerkbeheer heb ik ook interesse in programmeren
+                        en webtechnologie. Ik vind het interessant om te ontdekken hoe
+                        websites worden opgebouwd en hoe verschillende technologieën
+                        samenwerken om een gebruiksvriendelijke digitale omgeving te
+                        creëren. Ook Python en de mogelijkheden van artificiële
+                        intelligentie spreken mij aan. Ik experimenteer graag met nieuwe
+                        technologieën en zoek naar manieren om mijn technische kennis
+                        verder uit te breiden.
+                    </p>
+
+                    <p class="leading-relaxed mb-4">
+                        Op deze website verzamel ik projecten en opdrachten waaraan ik
+                        tijdens mijn studies en in mijn vrije tijd werk. Je vindt hier
+                        voorbeelden van webontwikkeling, netwerkgerelateerde opdrachten
+                        en persoonlijke technische projecten. Bij elk project probeer ik
+                        niet alleen het eindresultaat te tonen, maar ook een beeld te geven
+                        van het proces, de gebruikte technologieën en wat ik onderweg heb
+                        bijgeleerd.
+                    </p>
+
+                    <p class="leading-relaxed">
+                        Mijn doel is om mij verder te ontwikkelen binnen de IT-sector en
+                        mijn kennis van systeembeheer, netwerkbeheer en automatisering
+                        te versterken. Ik vind het belangrijk om nieuwsgierig te blijven,
+                        zelfstandig problemen te leren oplossen en nieuwe technologieën
+                        te blijven ontdekken. Via dit portfolio krijg je een overzicht
+                        van mijn leerproces, mijn interesses en de projecten waarmee ik
+                        mijn technische vaardigheden verder ontwikkel.
+                    </p>
+
+                </section>
+
             </main>
+
 
             
 
             <aside class="bg-[#1A1A1A] border border-[#003D27] rounded-lg p-4">
-                <img src="images/profiel_foto.jpg" alt="Profielfoto van Mathieu" width="400" height="400" class="size-24 rounded-full object-cover object-[32%_35%] mb-3">
+                <img src="images/profiel_foto.webp" alt="Profielfoto van Mathieu" width="400" height="400" class="size-24  rounded-full object-cover object-[32%_35%] mb-3">
 
                 <h2 class="text-2xl font-bold mb-3">Over mij</h2>
 
