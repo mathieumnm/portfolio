@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 {
   "projecten": [
     {
@@ -44,51 +43,4 @@
       "link": "project-in-ontwikkeling-3.html"
     }
   ]
-=======
-{
-  "projecten": [
-    {
-      "titel": "Webwiz — Netwerkbekabeling",
-      "samenvatting": "Een schoolproject rond netwerkbekabeling en het selecteren van netwerkcomponenten.",
-      "afbeelding": "images/server.webp",
-      "alt": "Serveropstelling voor een netwerkproject",
-      "link": "project-webwiz.html"
-    },
-    {
-      "titel": "Mijn portfolio website",
-      "samenvatting": "Een persoonlijke portfolio waarin ik mijn projecten en vaardigheden voorstel.",
-      "afbeelding": "images/portfolio.jpg",
-      "alt": "Computeropstelling bij het maken van de portfolio website",
-      "link": "project-portfolio.html"
-    },
-    {
-      "titel": "AI Trading Tool",
-      "samenvatting": "Een project in ontwikkeling dat nieuws en marktgegevens analyseert om inzichten voor aandelen en ETF's te verzamelen.",
-      "afbeelding": "images/AI-trading-tool.webp",
-      "alt": "AI Trading Tool project",
-      "link": "project-ai-trading-tool.html"
-    },
-    {
-      "titel": "Project in ontwikkeling",
-      "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "images/in-ontwikkeling.webp",
-      "alt": "Illustratie van een project in ontwikkeling",
-      "link": "project-in-ontwikkeling-1.html"
-    },
-    {
-      "titel": "Project in ontwikkeling",
-      "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "images/in-ontwikkeling.webp",
-      "alt": "Illustratie van een project in ontwikkeling",
-      "link": "project-in-ontwikkeling-2.html"
-    },
-    {
-      "titel": "Project in ontwikkeling",
-      "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "images/in-ontwikkeling.webp",
-      "alt": "Illustratie van een project in ontwikkeling",
-      "link": "project-in-ontwikkeling-3.html"
-    }
-  ]
->>>>>>> fdecbd1ef8d447db864e2ed5a91050891cf2a368
 }
