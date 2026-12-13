@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
@@ -28,35 +27,4 @@
     <url>
         <loc>https://mathieu-menten.netlify.app/project-in-ontwikkeling-3.html</loc>
     </url>
-=======
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://mathieu-menten.netlify.app/</loc>
-    </url>
-    <url>
-        <loc>https://mathieu-menten.netlify.app/portfolio.html</loc>
-    </url>
-    <url>
-        <loc>https://mathieu-menten.netlify.app/contact.html</loc>
-    </url>
-    <url>
-        <loc>https://mathieu-menten.netlify.app/project-webwiz.html</loc>
-    </url>
-    <url>
-        <loc>https://mathieu-menten.netlify.app/project-portfolio.html</loc>
-    </url>
-    <url>
-        <loc>https://mathieu-menten.netlify.app/project-AI-trading-tool.html</loc>
-    </url>
-    <url>
-        <loc>https://mathieu-menten.netlify.app/project-in-ontwikkeling-1.html</loc>
-    </url>
-    <url>
-        <loc>https://mathieu-menten.netlify.app/project-in-ontwikkeling-2.html</loc>
-    </url>
-    <url>
-        <loc>https://mathieu-menten.netlify.app/project-in-ontwikkeling-3.html</loc>
-    </url>
->>>>>>> fdecbd1ef8d447db864e2ed5a91050891cf2a368
 </urlset>
